@@ -20,41 +20,31 @@ and speaks the same data words (Hole_ID, From, To, Sample_ID, Easting, Northing,
 
 <table>
   <tr>
-    <th></th><th align="left">App</th><th align="left">What it does</th><th align="left">Runs on</th><th align="left">Get it</th>
+    <th align="left" width="190">App</th><th align="left">What it does</th><th align="left" width="120">Get it</th>
   </tr>
   <tr>
-    <td><img src="assets/icons/omnifield.png" width="44" alt=""></td>
-    <td><b><a href="https://github.com/Aroharyo/omnifield">OmniField</a></b><br><sub>COLLECT · v2.0.2</sub></td>
+    <td><img src="assets/icons/omnifield.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnifield">OmniField</a></b><br><sub>COLLECT · v2.0.2</sub><br><sub>Android 8+ phone &amp; tablet</sub></td>
     <td>Field app: stations, structures, samples and photos on offline maps; drillhole logging with core-tray photos; COGO survey tools; AR structure measurement on oriented core; a pocket reference of field notes.</td>
-    <td>Android 8+<br>phone &amp; tablet</td>
     <td><a href="https://github.com/Aroharyo/omnifield/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnifield#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnifield/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
-    <td><img src="assets/icons/omnished.png" width="44" alt=""></td>
-    <td><b><a href="https://github.com/Aroharyo/omnished">OmniShed</a></b><br><sub>CONNECT · v2.1</sub></td>
+    <td><img src="assets/icons/omnished.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnished">OmniShed</a></b><br><sub>CONNECT · v2.1</sub><br><sub>Windows 10/11</sub></td>
     <td>Geological database: drillholes, assays, QAQC and approvals in one checked store. 42 checks on every import, lab certificates read as they come, 8 user roles, tested with 1.2 million rows.</td>
-    <td>Windows 10/11</td>
     <td><a href="https://github.com/Aroharyo/omnished/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnished#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnished/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
-    <td><img src="assets/icons/omnigis.png" width="44" alt=""></td>
-    <td><b><a href="https://github.com/Aroharyo/omnigis">OmniGIS</a></b><br><sub>DISCOVER · MAP · v1.6</sub></td>
+    <td><img src="assets/icons/omnigis.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnigis">OmniGIS</a></b><br><sub>DISCOVER · MAP · v1.6</sub><br><sub>Windows 10/11</sub></td>
     <td>2D maps: edit, analyse and print geology maps, sections and field sheets. 125 tools, 1,316 map symbols plus 205 geology patterns, 200+ coordinate systems including DGN95 and TM-3.</td>
-    <td>Windows 10/11</td>
     <td><a href="https://github.com/Aroharyo/omnigis/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnigis#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnigis/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
-    <td><img src="assets/icons/omni3dx.png" width="44" alt=""></td>
-    <td><b><a href="https://github.com/Aroharyo/omni3dx">Omni3Dx</a></b><br><sub>DISCOVER · MODEL · v3.5</sub></td>
+    <td><img src="assets/icons/omni3dx.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omni3dx">Omni3Dx</a></b><br><sub>DISCOVER · MODEL · v3.5</sub><br><sub>Windows 10/11</sub></td>
     <td>3D workspace: drillholes, sections, seam models, wireframes, volumes by bench and plans. 391 tools on 11 tabs, found with Ctrl+K; reads 30 file types and writes 17.</td>
-    <td>Windows 10/11</td>
     <td><a href="https://github.com/Aroharyo/omni3dx/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omni3dx#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omni3dx/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
-    <td><img src="assets/icons/omnisyte.png" width="44" alt=""></td>
-    <td><b><a href="https://github.com/Aroharyo/omnisyte">OmniSyte</a></b><br><sub>DISCOVER · ANALYSE · v3.6.1</sub></td>
+    <td><img src="assets/icons/omnisyte.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnisyte">OmniSyte</a></b><br><sub>DISCOVER · ANALYSE · v3.6.1</sub><br><sub>Windows 10/11</sub></td>
     <td>Analytics and reports: QAQC, statistics, 248 diagrams that each cite their source, 12 deposit models, explained machine learning, and a one-click report in Word.</td>
-    <td>Windows 10/11</td>
     <td><a href="https://github.com/Aroharyo/omnisyte/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnisyte#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnisyte/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
 </table>
@@ -63,30 +53,10 @@ and speaks the same data words (Hole_ID, From, To, Sample_ID, Easting, Northing,
 
 ## One data loop
 
-```mermaid
-flowchart LR
-  src1([Outcrops · trenches · drill rigs]) --> F
-  src2([Lab certificates]) --> S
-  src3([Old files: Excel · shapefiles · DXF · grids]) --> S
-  subgraph COLLECT
-    F[OmniField<br/>field app]
-  end
-  subgraph CONNECT
-    S[(OmniShed<br/>checked database)]
-  end
-  subgraph DISCOVER
-    G[OmniGIS<br/>2D maps]
-    X[Omni3Dx<br/>3D models]
-    Y[OmniSyte<br/>analytics and reports]
-  end
-  F -- "OmniShed package" --> S
-  S --> G
-  S --> X
-  S --> Y
-  G -. "KMZ / GeoPDF layouts back to the field" .-> F
-  classDef app fill:#0AA9C0,stroke:#077F91,color:#ffffff;
-  class F,S,G,X,Y app;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img alt="OmniField collects, OmniShed checks and connects, OmniGIS, Omni3Dx and OmniSyte discover; maps go back to the field as KMZ or GeoPDF." src="assets/flow-light.svg" width="100%">
+</picture>
 
 ## Install
 
