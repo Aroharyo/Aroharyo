@@ -23,7 +23,7 @@ and speaks the same data words (Hole_ID, From, To, Sample_ID, Easting, Northing,
     <th align="left" width="190">App</th><th align="left">What it does</th><th align="left" width="120">Get it</th>
   </tr>
   <tr>
-    <td><img src="assets/icons/omnifield.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnifield">OmniField</a></b><br><sub>COLLECT · v2.0.2</sub><br><sub>Android 8+ phone &amp; tablet</sub></td>
+    <td><img src="assets/icons/omnifield.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omnifield">OmniField</a></b><br><sub>COLLECT · v2.1.0</sub><br><sub>Android 8+ phone &amp; tablet</sub></td>
     <td>Field app: stations, structures, samples and photos on offline maps; drillhole logging with core-tray photos; COGO survey tools; AR structure measurement on oriented core; a pocket reference of field notes.</td>
     <td><a href="https://github.com/Aroharyo/omnifield/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnifield#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnifield/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
