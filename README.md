@@ -16,6 +16,8 @@ from the outcrop to the decision: **collect** it once in the field, **connect** 
 **discover** what it means in maps, 3D models and statistics. Every app works offline, keeps your data on your own device,
 and speaks the same data words (Hole_ID, From, To, Sample_ID, Easting, Northing, RL…).
 
+<p align="center"><b>→ <a href="https://aroharyo.github.io/">aroharyo.github.io</a></b> · one page to download every installer and user guide</p>
+
 ## The apps
 
 <table>
