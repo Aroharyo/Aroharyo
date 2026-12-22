@@ -40,8 +40,8 @@ and speaks the same data words (Hole_ID, From, To, Sample_ID, Easting, Northing,
     <td><a href="https://github.com/Aroharyo/omnigis/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omnigis#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omnigis/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
-    <td><img src="assets/icons/omni3dx.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omni3dx">Omni3Dx</a></b><br><sub>DISCOVER · MODEL · v3.5</sub><br><sub>Windows 10/11</sub></td>
-    <td>3D workspace: drillholes, sections, seam models, wireframes, volumes by bench and plans. 391 tools on 11 tabs, found with Ctrl+K; reads 30 file types and writes 17.</td>
+    <td><img src="assets/icons/omni3dx.png" width="40" align="left" alt=""><b><a href="https://github.com/Aroharyo/omni3dx">Omni3Dx</a></b><br><sub>DISCOVER · MODEL · v3.6</sub><br><sub>Windows 10/11</sub></td>
+    <td>3D workspace: drillholes, sections, seam models, wireframes, structural analysis, volumes by bench and plans. 408 tools on 11 tabs, found with Ctrl+K; saved workspaces and views; reads 30 file types and writes 17.</td>
     <td><a href="https://github.com/Aroharyo/omni3dx/releases/latest">Download</a><br><a href="https://github.com/Aroharyo/omni3dx#user-guide">User guide</a><br><a href="https://github.com/Aroharyo/omni3dx/blob/main/CHANGELOG.md">What's new</a></td>
   </tr>
   <tr>
